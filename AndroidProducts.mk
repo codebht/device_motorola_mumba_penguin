@@ -3,5 +3,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_mumba.mk
+# Product makefiles for mumba are defined under vendor/aospa/products/mumba.
