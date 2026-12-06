@@ -3,4 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Product makefiles for mumba are defined under vendor/aospa/products/mumba.
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/aospa_mumba.mk
+
+COMMON_LUNCH_CHOICES := \
+    aospa_mumba-userdebug \
+    aospa_mumba-user
